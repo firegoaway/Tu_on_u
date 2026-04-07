@@ -1196,7 +1196,7 @@ class MaxThermoTabWidget(BaseCalcTab):
         self._create_input_field(left_layout, "k_input", "k", "2",
                                 "Коэффициент отношения поверхности горючей нагрузки к площади")
         self._create_input_field(left_layout, "Tu_0_input", "Tu₀", "38",
-                                "Максимальная температура года, °C")
+                                "Максимальная температура теплого периода года, °C")
         self._create_input_field(left_layout, "Tu_i_input", "Tuᵢ", "68",
                                 "Критическая температура чувствительного элемента извещателя, °C")
 
@@ -1867,7 +1867,7 @@ class DiffThermoTabWidget(BaseCalcTab):
         self._create_input_field(left_layout, "k_input", "k", "2",
                                 "Коэффициент отношения поверхности горючей нагрузки к площади")
         self._create_input_field(left_layout, "Tu_0_input", "Tu₀", "38",
-                                "Максимальная температура года, °C")
+                                "Максимальная температура теплого периода года, °C")
         # Вместо Tuᵢ — Tdi (критическая скорость прогрева, °C/мин)
         self._create_input_field(left_layout, "Tdi_input", "T<sub>di</sub>", "10",
                                 "Критическая скорость прогрева дифференциального теплового извещателя, °C/мин")
